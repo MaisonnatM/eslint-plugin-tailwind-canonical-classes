@@ -24,7 +24,7 @@ type CanonicalizeSync = (
 // Spawned on the first cache miss so fully cached runs never start Tailwind.
 let canonicalizeSync: CanonicalizeSync | undefined;
 
-/** Mirrors the error synckit 0.11 throws when its wait runs out (`Atomics.wait() failed: timed-out` in synckit/lib/helpers.js). */
+/** Mirrors the error synckit throws when its wait runs out (`Atomics.wait() failed: timed-out` in synckit/lib/helpers.js). */
 function isSynckitTimeout(error: unknown): boolean {
   return error instanceof Error && error.message.includes('Atomics.wait() failed: timed-out');
 }
